@@ -120,6 +120,47 @@ export declare const arcaneRealms: {
   };
 };
 
+export declare const mealPlanner: {
+  primitive: {
+    green: {
+      '50': string;
+      '100': string;
+      '200': string;
+      '300': string;
+      '400': string;
+      '500': string;
+      '600': string;
+      '700': string;
+      '800': string;
+      '900': string;
+    };
+    terracotta: {
+      '50': string;
+      '100': string;
+      '200': string;
+      '300': string;
+      '400': string;
+      '500': string;
+      '600': string;
+      '700': string;
+      '800': string;
+      '900': string;
+    };
+    amber: {
+      '50': string;
+      '100': string;
+      '200': string;
+      '300': string;
+      '400': string;
+      '500': string;
+      '600': string;
+      '700': string;
+      '800': string;
+      '900': string;
+    };
+  };
+};
+
 export declare const brands: {
   gymAndTonic: {
   primitive: {
@@ -234,6 +275,46 @@ export declare const brands: {
     blur: string;
     shadow: string;
     shadowHover: string;
+  };
+};
+  mealPlanner: {
+  primitive: {
+    green: {
+      '50': string;
+      '100': string;
+      '200': string;
+      '300': string;
+      '400': string;
+      '500': string;
+      '600': string;
+      '700': string;
+      '800': string;
+      '900': string;
+    };
+    terracotta: {
+      '50': string;
+      '100': string;
+      '200': string;
+      '300': string;
+      '400': string;
+      '500': string;
+      '600': string;
+      '700': string;
+      '800': string;
+      '900': string;
+    };
+    amber: {
+      '50': string;
+      '100': string;
+      '200': string;
+      '300': string;
+      '400': string;
+      '500': string;
+      '600': string;
+      '700': string;
+      '800': string;
+      '900': string;
+    };
   };
 };
 };

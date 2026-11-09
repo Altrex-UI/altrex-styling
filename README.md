@@ -69,6 +69,16 @@ const Button = styled.button`
 - `colors.error.*` - Error state colors
 - `colors.info.*` - Info state colors
 
+### Brands
+
+Per-app palettes live under `brands.<app>`:
+
+- `brands.gymAndTonic.*` - Gym and Tonic
+- `brands.arcaneRealms.*` - Arcane Realms
+- `brands.mealPlanner.primitive.{green,terracotta,amber}.*` - Meal Planner (50-900 ramps), e.g.
+  `--altrex-brands-mealPlanner-primitive-green-600`. White text needs 600 or darker on green and
+  terracotta (AA 4.5:1); on amber use 700+ text over 50/100 backgrounds.
+
 ### Spacing
 
 Scale from `spacing.0` (0) to `spacing.24` (6rem)

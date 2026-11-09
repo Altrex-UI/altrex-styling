@@ -320,6 +320,46 @@ export const tokens = {
         "shadow": "0 8px 32px rgba(0, 0, 0, 0.1)",
         "shadowHover": "0 12px 40px rgba(0, 0, 0, 0.15)"
       }
+    },
+    "mealPlanner": {
+      "primitive": {
+        "green": {
+          "50": "#f1f7f3",
+          "100": "#dfece4",
+          "200": "#c0d9ca",
+          "300": "#97bfa8",
+          "400": "#6aa184",
+          "500": "#4a8467",
+          "600": "#386a52",
+          "700": "#2e5644",
+          "800": "#264538",
+          "900": "#1c342b"
+        },
+        "terracotta": {
+          "50": "#fdf3ee",
+          "100": "#fae3d6",
+          "200": "#f4c3a8",
+          "300": "#eb9a72",
+          "400": "#df7347",
+          "500": "#c95a2e",
+          "600": "#a64723",
+          "700": "#853a1f",
+          "800": "#6b311d",
+          "900": "#4a2214"
+        },
+        "amber": {
+          "50": "#fff8e6",
+          "100": "#feedc2",
+          "200": "#fcd985",
+          "300": "#f8c04a",
+          "400": "#eea624",
+          "500": "#d18a12",
+          "600": "#a8690c",
+          "700": "#7f4f0e",
+          "800": "#643f10",
+          "900": "#45290a"
+        }
+      }
     }
   }
 };
@@ -560,7 +600,37 @@ export const flatTokens = {
   "brands.arcaneRealms.glass.borderHover": "rgba(255, 255, 255, 0.3)",
   "brands.arcaneRealms.glass.blur": "blur(20px)",
   "brands.arcaneRealms.glass.shadow": "0 8px 32px rgba(0, 0, 0, 0.1)",
-  "brands.arcaneRealms.glass.shadowHover": "0 12px 40px rgba(0, 0, 0, 0.15)"
+  "brands.arcaneRealms.glass.shadowHover": "0 12px 40px rgba(0, 0, 0, 0.15)",
+  "brands.mealPlanner.primitive.green.50": "#f1f7f3",
+  "brands.mealPlanner.primitive.green.100": "#dfece4",
+  "brands.mealPlanner.primitive.green.200": "#c0d9ca",
+  "brands.mealPlanner.primitive.green.300": "#97bfa8",
+  "brands.mealPlanner.primitive.green.400": "#6aa184",
+  "brands.mealPlanner.primitive.green.500": "#4a8467",
+  "brands.mealPlanner.primitive.green.600": "#386a52",
+  "brands.mealPlanner.primitive.green.700": "#2e5644",
+  "brands.mealPlanner.primitive.green.800": "#264538",
+  "brands.mealPlanner.primitive.green.900": "#1c342b",
+  "brands.mealPlanner.primitive.terracotta.50": "#fdf3ee",
+  "brands.mealPlanner.primitive.terracotta.100": "#fae3d6",
+  "brands.mealPlanner.primitive.terracotta.200": "#f4c3a8",
+  "brands.mealPlanner.primitive.terracotta.300": "#eb9a72",
+  "brands.mealPlanner.primitive.terracotta.400": "#df7347",
+  "brands.mealPlanner.primitive.terracotta.500": "#c95a2e",
+  "brands.mealPlanner.primitive.terracotta.600": "#a64723",
+  "brands.mealPlanner.primitive.terracotta.700": "#853a1f",
+  "brands.mealPlanner.primitive.terracotta.800": "#6b311d",
+  "brands.mealPlanner.primitive.terracotta.900": "#4a2214",
+  "brands.mealPlanner.primitive.amber.50": "#fff8e6",
+  "brands.mealPlanner.primitive.amber.100": "#feedc2",
+  "brands.mealPlanner.primitive.amber.200": "#fcd985",
+  "brands.mealPlanner.primitive.amber.300": "#f8c04a",
+  "brands.mealPlanner.primitive.amber.400": "#eea624",
+  "brands.mealPlanner.primitive.amber.500": "#d18a12",
+  "brands.mealPlanner.primitive.amber.600": "#a8690c",
+  "brands.mealPlanner.primitive.amber.700": "#7f4f0e",
+  "brands.mealPlanner.primitive.amber.800": "#643f10",
+  "brands.mealPlanner.primitive.amber.900": "#45290a"
 };
 
 export const cssVarNames = {
@@ -799,5 +869,35 @@ export const cssVarNames = {
   "brands.arcaneRealms.glass.borderHover": "--altrex-brands-arcaneRealms-glass-borderHover",
   "brands.arcaneRealms.glass.blur": "--altrex-brands-arcaneRealms-glass-blur",
   "brands.arcaneRealms.glass.shadow": "--altrex-brands-arcaneRealms-glass-shadow",
-  "brands.arcaneRealms.glass.shadowHover": "--altrex-brands-arcaneRealms-glass-shadowHover"
+  "brands.arcaneRealms.glass.shadowHover": "--altrex-brands-arcaneRealms-glass-shadowHover",
+  "brands.mealPlanner.primitive.green.50": "--altrex-brands-mealPlanner-primitive-green-50",
+  "brands.mealPlanner.primitive.green.100": "--altrex-brands-mealPlanner-primitive-green-100",
+  "brands.mealPlanner.primitive.green.200": "--altrex-brands-mealPlanner-primitive-green-200",
+  "brands.mealPlanner.primitive.green.300": "--altrex-brands-mealPlanner-primitive-green-300",
+  "brands.mealPlanner.primitive.green.400": "--altrex-brands-mealPlanner-primitive-green-400",
+  "brands.mealPlanner.primitive.green.500": "--altrex-brands-mealPlanner-primitive-green-500",
+  "brands.mealPlanner.primitive.green.600": "--altrex-brands-mealPlanner-primitive-green-600",
+  "brands.mealPlanner.primitive.green.700": "--altrex-brands-mealPlanner-primitive-green-700",
+  "brands.mealPlanner.primitive.green.800": "--altrex-brands-mealPlanner-primitive-green-800",
+  "brands.mealPlanner.primitive.green.900": "--altrex-brands-mealPlanner-primitive-green-900",
+  "brands.mealPlanner.primitive.terracotta.50": "--altrex-brands-mealPlanner-primitive-terracotta-50",
+  "brands.mealPlanner.primitive.terracotta.100": "--altrex-brands-mealPlanner-primitive-terracotta-100",
+  "brands.mealPlanner.primitive.terracotta.200": "--altrex-brands-mealPlanner-primitive-terracotta-200",
+  "brands.mealPlanner.primitive.terracotta.300": "--altrex-brands-mealPlanner-primitive-terracotta-300",
+  "brands.mealPlanner.primitive.terracotta.400": "--altrex-brands-mealPlanner-primitive-terracotta-400",
+  "brands.mealPlanner.primitive.terracotta.500": "--altrex-brands-mealPlanner-primitive-terracotta-500",
+  "brands.mealPlanner.primitive.terracotta.600": "--altrex-brands-mealPlanner-primitive-terracotta-600",
+  "brands.mealPlanner.primitive.terracotta.700": "--altrex-brands-mealPlanner-primitive-terracotta-700",
+  "brands.mealPlanner.primitive.terracotta.800": "--altrex-brands-mealPlanner-primitive-terracotta-800",
+  "brands.mealPlanner.primitive.terracotta.900": "--altrex-brands-mealPlanner-primitive-terracotta-900",
+  "brands.mealPlanner.primitive.amber.50": "--altrex-brands-mealPlanner-primitive-amber-50",
+  "brands.mealPlanner.primitive.amber.100": "--altrex-brands-mealPlanner-primitive-amber-100",
+  "brands.mealPlanner.primitive.amber.200": "--altrex-brands-mealPlanner-primitive-amber-200",
+  "brands.mealPlanner.primitive.amber.300": "--altrex-brands-mealPlanner-primitive-amber-300",
+  "brands.mealPlanner.primitive.amber.400": "--altrex-brands-mealPlanner-primitive-amber-400",
+  "brands.mealPlanner.primitive.amber.500": "--altrex-brands-mealPlanner-primitive-amber-500",
+  "brands.mealPlanner.primitive.amber.600": "--altrex-brands-mealPlanner-primitive-amber-600",
+  "brands.mealPlanner.primitive.amber.700": "--altrex-brands-mealPlanner-primitive-amber-700",
+  "brands.mealPlanner.primitive.amber.800": "--altrex-brands-mealPlanner-primitive-amber-800",
+  "brands.mealPlanner.primitive.amber.900": "--altrex-brands-mealPlanner-primitive-amber-900"
 };
