@@ -360,6 +360,34 @@ export const tokens = {
           "900": "#45290a"
         }
       }
+    },
+    "hospitalityCms": {
+      "primitive": {
+        "amber": {
+          "50": "#fffbeb",
+          "100": "#fef3c7",
+          "200": "#fde68a",
+          "300": "#fcd34d",
+          "400": "#fbbf24",
+          "500": "#f59e0b",
+          "600": "#d97706",
+          "700": "#b45309",
+          "800": "#92400e",
+          "900": "#78350f"
+        },
+        "orange": {
+          "50": "#fff7ed",
+          "100": "#ffedd5",
+          "200": "#fed7aa",
+          "300": "#fdba74",
+          "400": "#fb923c",
+          "500": "#f97316",
+          "600": "#ea580c",
+          "700": "#c2410c",
+          "800": "#9a3412",
+          "900": "#7c2d12"
+        }
+      }
     }
   }
 };
@@ -630,7 +658,27 @@ export const flatTokens = {
   "brands.mealPlanner.primitive.amber.600": "#a8690c",
   "brands.mealPlanner.primitive.amber.700": "#7f4f0e",
   "brands.mealPlanner.primitive.amber.800": "#643f10",
-  "brands.mealPlanner.primitive.amber.900": "#45290a"
+  "brands.mealPlanner.primitive.amber.900": "#45290a",
+  "brands.hospitalityCms.primitive.amber.50": "#fffbeb",
+  "brands.hospitalityCms.primitive.amber.100": "#fef3c7",
+  "brands.hospitalityCms.primitive.amber.200": "#fde68a",
+  "brands.hospitalityCms.primitive.amber.300": "#fcd34d",
+  "brands.hospitalityCms.primitive.amber.400": "#fbbf24",
+  "brands.hospitalityCms.primitive.amber.500": "#f59e0b",
+  "brands.hospitalityCms.primitive.amber.600": "#d97706",
+  "brands.hospitalityCms.primitive.amber.700": "#b45309",
+  "brands.hospitalityCms.primitive.amber.800": "#92400e",
+  "brands.hospitalityCms.primitive.amber.900": "#78350f",
+  "brands.hospitalityCms.primitive.orange.50": "#fff7ed",
+  "brands.hospitalityCms.primitive.orange.100": "#ffedd5",
+  "brands.hospitalityCms.primitive.orange.200": "#fed7aa",
+  "brands.hospitalityCms.primitive.orange.300": "#fdba74",
+  "brands.hospitalityCms.primitive.orange.400": "#fb923c",
+  "brands.hospitalityCms.primitive.orange.500": "#f97316",
+  "brands.hospitalityCms.primitive.orange.600": "#ea580c",
+  "brands.hospitalityCms.primitive.orange.700": "#c2410c",
+  "brands.hospitalityCms.primitive.orange.800": "#9a3412",
+  "brands.hospitalityCms.primitive.orange.900": "#7c2d12"
 };
 
 export const cssVarNames = {
@@ -899,5 +947,26 @@ export const cssVarNames = {
   "brands.mealPlanner.primitive.amber.600": "--altrex-brands-mealPlanner-primitive-amber-600",
   "brands.mealPlanner.primitive.amber.700": "--altrex-brands-mealPlanner-primitive-amber-700",
   "brands.mealPlanner.primitive.amber.800": "--altrex-brands-mealPlanner-primitive-amber-800",
-  "brands.mealPlanner.primitive.amber.900": "--altrex-brands-mealPlanner-primitive-amber-900"
+  "brands.mealPlanner.primitive.amber.900": "--altrex-brands-mealPlanner-primitive-amber-900",
+  "brands.hospitalityCms.primitive.amber.50": "--altrex-brands-hospitalityCms-primitive-amber-50",
+  "brands.hospitalityCms.primitive.amber.100": "--altrex-brands-hospitalityCms-primitive-amber-100",
+  "brands.hospitalityCms.primitive.amber.200": "--altrex-brands-hospitalityCms-primitive-amber-200",
+  "brands.hospitalityCms.primitive.amber.300": "--altrex-brands-hospitalityCms-primitive-amber-300",
+  "brands.hospitalityCms.primitive.amber.400": "--altrex-brands-hospitalityCms-primitive-amber-400",
+  "brands.hospitalityCms.primitive.amber.500": "--altrex-brands-hospitalityCms-primitive-amber-500",
+  "brands.hospitalityCms.primitive.amber.600": "--altrex-brands-hospitalityCms-primitive-amber-600",
+  "brands.hospitalityCms.primitive.amber.700": "--altrex-brands-hospitalityCms-primitive-amber-700",
+  "brands.hospitalityCms.primitive.amber.800": "--altrex-brands-hospitalityCms-primitive-amber-800",
+  "brands.hospitalityCms.primitive.amber.900": "--altrex-brands-hospitalityCms-primitive-amber-900",
+  "brands.hospitalityCms.primitive.orange.50": "--altrex-brands-hospitalityCms-primitive-orange-50",
+  "brands.hospitalityCms.primitive.orange.100": "--altrex-brands-hospitalityCms-primitive-orange-100",
+  "brands.hospitalityCms.primitive.orange.200": "--altrex-brands-hospitalityCms-primitive-orange-200",
+  "brands.hospitalityCms.primitive.orange.300": "--altrex-brands-hospitalityCms-primitive-orange-300",
+  "brands.hospitalityCms.primitive.orange.400": "--altrex-brands-hospitalityCms-primitive-orange-400",
+  "brands.hospitalityCms.primitive.orange.500": "--altrex-brands-hospitalityCms-primitive-orange-500",
+  "brands.hospitalityCms.primitive.orange.600": "--altrex-brands-hospitalityCms-primitive-orange-600",
+  "brands.hospitalityCms.primitive.orange.700": "--altrex-brands-hospitalityCms-primitive-orange-700",
+  "brands.hospitalityCms.primitive.orange.800": "--altrex-brands-hospitalityCms-primitive-orange-800",
+  "brands.hospitalityCms.primitive.orange.900": "--altrex-brands-hospitalityCms-primitive-orange-900"
 };
+

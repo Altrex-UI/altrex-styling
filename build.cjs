@@ -59,26 +59,46 @@ function generateCSS(tokens) {
   return css;
 }
 
-// Generate JavaScript/TypeScript exports
-function generateJS(tokens) {
-  let js = '/**\n';
-  js += ' * Altrex Design System Tokens\n';
-  js += ' * Generated automatically - do not edit\n';
-  js += ' */\n\n';
-  js += `export const tokens = ${JSON.stringify(tokens, null, 2)};\n\n`;
-
-  // Also export flattened version for convenience
+// The three JS exports: nested tokens, flattened tokens and the CSS variable name of each.
+function jsExports(tokens) {
   const flattened = flattenTokens(tokens);
-  js += `export const flatTokens = ${JSON.stringify(flattened, null, 2)};\n\n`;
-
-  // Export CSS variable names map
   const cssVarNames = {};
   for (const key of Object.keys(flattened)) {
     cssVarNames[key] = toCssVarName(key);
   }
-  js += `export const cssVarNames = ${JSON.stringify(cssVarNames, null, 2)};\n`;
+  return { tokens, flatTokens: flattened, cssVarNames };
+}
 
+const JS_HEADER = '/**\n * Altrex Design System Tokens\n * Generated automatically - do not edit\n */\n\n';
+
+// ES module build (dist/tokens.js)
+function generateJS(tokens) {
+  let js = JS_HEADER;
+  for (const [name, value] of Object.entries(jsExports(tokens))) {
+    js += `export const ${name} = ${JSON.stringify(value, null, 2)};\n\n`;
+  }
   return js;
+}
+
+// CommonJS build (dist/tokens.cjs), for require() on Node versions that can't load ES modules
+function generateCJS(tokens) {
+  let js = JS_HEADER + "'use strict';\n\n";
+  for (const [name, value] of Object.entries(jsExports(tokens))) {
+    js += `exports.${name} = ${JSON.stringify(value, null, 2)};\n\n`;
+  }
+  return js;
+}
+
+// Type declarations with the real token tree, so e.g. tokens.brands.mealPlanner.primitive.green['600'] type-checks
+function generateTokensDts(tokens) {
+  const flatKeys = Object.entries(flattenTokens(tokens))
+    .map(([key, value]) => `  '${key}': ${typeof value === 'number' ? 'number' : 'string'};`)
+    .join('\n');
+  let dts = JS_HEADER;
+  dts += `export declare const tokens: ${buildDtsType(tokens)};\n\n`;
+  dts += `export declare const flatTokens: {\n${flatKeys}\n};\n\n`;
+  dts += `export declare const cssVarNames: { [K in keyof typeof flatTokens]: string };\n`;
+  return dts;
 }
 
 // Generate Stylus variables
@@ -242,43 +262,23 @@ writeFileSync(join(distDir, 'react-native.js'), rnContent);
 const rnDtsContent = generateReactNativeDts(tokens);
 writeFileSync(join(distDir, 'react-native.d.ts'), rnDtsContent);
 
-// TypeScript declaration file for the main export
-const dtsContent = `/**
- * Altrex Design System Tokens
- * Generated automatically - do not edit
- */
+// ES module and CommonJS entry points, each with its declarations
+writeFileSync(join(distDir, 'tokens.cjs'), generateCJS(tokens));
+const tokensDts = generateTokensDts(tokens);
+writeFileSync(join(distDir, 'tokens.d.ts'), tokensDts);
+writeFileSync(join(distDir, 'tokens.d.cts'), tokensDts);
 
-export const tokens: {
-  colors: Record<string, Record<string, string>>;
-  spacing: Record<string, string>;
-  fontSize: Record<string, string>;
-  fontWeight: Record<string, string>;
-  lineHeight: Record<string, string>;
-  borderRadius: Record<string, string>;
-  shadow: Record<string, string>;
-  breakpoints: Record<string, string>;
-  touchTarget: Record<string, string>;
-  fluidSpacing: Record<string, string>;
-  fluidTypography: Record<string, string>;
-  brands: Record<string, unknown>;
-};
-
-export const flatTokens: Record<string, string | number>;
-export const cssVarNames: Record<string, string>;
-`;
-
-writeFileSync(join(distDir, 'tokens.d.ts'), dtsContent);
-
-// Create index file for easier imports
-const indexContent = `export * from './tokens.js';\n`;
-writeFileSync(join(distDir, 'index.js'), indexContent);
+writeFileSync(join(distDir, 'index.js'), `export * from './tokens.js';\n`);
+writeFileSync(join(distDir, 'index.cjs'), `'use strict';\n\nmodule.exports = require('./tokens.cjs');\n`);
+writeFileSync(join(distDir, 'index.d.ts'), `export * from './tokens.js';\n`);
+writeFileSync(join(distDir, 'index.d.cts'), `export * from './tokens.cjs';\n`);
 
 console.log('✓ Build complete!');
 console.log(`  Generated ${Object.keys(flattenTokens(tokens)).length} design tokens`);
 console.log(`  → dist/tokens.css`);
-console.log(`  → dist/tokens.js`);
+console.log(`  → dist/tokens.js, dist/tokens.cjs`);
 console.log(`  → dist/tokens.styl`);
-console.log(`  → dist/tokens.d.ts`);
+console.log(`  → dist/tokens.d.ts, dist/tokens.d.cts`);
 console.log(`  → dist/react-native.js`);
 console.log(`  → dist/react-native.d.ts`);
-console.log(`  → dist/index.js`);
+console.log(`  → dist/index.js, dist/index.cjs (+ .d.ts, .d.cts)`);

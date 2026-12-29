@@ -15,7 +15,7 @@ npm install @altrex-ui/styling
 Import the CSS file in your main stylesheet or HTML:
 
 ```css
-@import '@altrex-ui/styling/dist/tokens.css';
+@import '@altrex-ui/styling/tokens.css';
 ```
 
 Then use the CSS variables in your styles:
@@ -36,7 +36,8 @@ Then use the CSS variables in your styles:
 
 ### JavaScript/TypeScript
 
-Import tokens directly in your JavaScript or TypeScript files:
+Import tokens directly in your JavaScript or TypeScript files. The package ships both an ES module
+and a CommonJS build, each with type declarations for the full token tree:
 
 ```javascript
 import { tokens, flatTokens, cssVarNames } from '@altrex-ui/styling';
@@ -78,6 +79,9 @@ Per-app palettes live under `brands.<app>`:
 - `brands.mealPlanner.primitive.{green,terracotta,amber}.*` - Meal Planner (50-900 ramps), e.g.
   `--altrex-brands-mealPlanner-primitive-green-600`. White text needs 600 or darker on green and
   terracotta (AA 4.5:1); on amber use 700+ text over 50/100 backgrounds.
+- `brands.hospitalityCms.primitive.{amber,orange}.*` - Hospitality CMS (50-900 ramps), e.g.
+  `--altrex-brands-hospitalityCms-primitive-amber-500`. Amber 500 is the default primary and
+  orange 400 the default secondary. Both need near-black text: white text needs amber or orange 700+.
 
 ### Spacing
 
